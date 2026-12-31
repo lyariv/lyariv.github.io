@@ -146,18 +146,7 @@ a.main-nav{
 		top: 50px;
 		width:100px;
 		z-index: 100;
-	}
-
-	#graphic{
-		order: 2;
-		left:30px;
-	}
-
-	#h-menu{
-		order: 1;
-		left: 60px;
-	}
-	
+	}	
 	
 	#box1, #box2, #box3, #box4, #box5, #box6, #box7{
 		height:72px;
@@ -219,7 +208,7 @@ a.main-nav{
 		font-size: 1.3em;
 		border: 0;
 		top: 120px;
-		left:60px;	
+		left:10px;	
 	}
 
 	#navWrap{

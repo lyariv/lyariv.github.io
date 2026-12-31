@@ -350,3 +350,11 @@ div.supplemental .new-line{
     display: block;
     margin: 0 0 1em 0;
 }
+#graphic object{
+	position: absolute;
+	left: -17px;
+	top: -20px;
+	width: 165px;
+	height: 395px;
+	pointer-events: none;
+}

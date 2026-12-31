@@ -147,6 +147,16 @@ a.main-nav{
 		width:100px;
 		z-index: 100;
 	}
+
+	#graphic{
+		order: 2;
+		left:30px;
+	}
+
+	#h-menu{
+		order: 1;
+		left: 60px;
+	}
 	
 	
 	#box1, #box2, #box3, #box4, #box5, #box6, #box7{

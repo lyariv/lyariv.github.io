@@ -1,13 +1,16 @@
-function toggleNavPanel(){
-    var panel = document.getElementById('nav-dialog'), 
-    navarrow = document.getElementById("hamburger"), maxH="400px";
+var panel = document.getElementById("nav-dialog"),
+    hamburger = document.getElementById("hamburger");
 
-    if(panel.open){
-        panel.hide();
-    } else {
-        panel.showModal();
+// The menu button opens the phone menu.
+hamburger.addEventListener("click", function(){
+    panel.showModal();
+});
+
+// Tapping anywhere outside the menu closes it.
+panel.addEventListener("click", function(e){
+    if(e.target !== panel) return;
+    var r = panel.getBoundingClientRect();
+    if(e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom){
+        panel.close();
     }
-}
-
-var el = document.getElementById("hamburger");
-el.addEventListener("click", toggleNavPanel, false);
+});
